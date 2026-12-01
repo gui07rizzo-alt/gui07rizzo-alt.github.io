@@ -125,6 +125,7 @@ h2 em{font-style:normal;color:var(--red)}
 .tag{font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);border-radius:5px;padding:3px 7px;color:var(--muted);background:#fff}
 .ext{display:inline-block;margin-top:12px;font-family:var(--mono);font-size:.74rem;color:var(--red);border-bottom:1px solid currentColor}
 .ext:hover{opacity:.75}
+.card .ext{margin-top:14px}
 .hint{font-family:var(--mono);font-size:.68rem;color:var(--muted);margin-top:14px}
 
 /* cards */
@@ -247,6 +248,86 @@ footer{background:var(--dark);border-radius:44px 44px 0 0;color:#a3a097;padding:
   .skills{grid-template-columns:repeat(2,1fr)}
   footer{border-radius:28px 28px 0 0}
 }
+
+/* ===== Gui's own theme ===== */
+:root{--paper:#fbfaf6;--paper-2:#f2efe6;--ink:#0f1b2d;--ink-2:#34404f;--muted:#6b7480;--line:#e3dfd3;
+  --dark:#0b1a16;--red:#0f7b5f;--red-soft:#e3f2ec;--gold:#d9a441;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+h1,h2,.ebox h3,.card h3,.feature h3,.flogo,.press-card h3{font-family:var(--serif)}
+h1{font-weight:600;letter-spacing:-.02em;line-height:.98}
+h1 em{font-style:italic;color:var(--gold);font-weight:500}
+h2{font-weight:600;letter-spacing:-.02em}
+h2 em{font-style:italic;color:var(--red);font-weight:500}
+.eyebrow{font-family:var(--sans);font-weight:600;letter-spacing:.16em;color:var(--gold);display:flex;align-items:center;gap:10px}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:#1fbf8f;box-shadow:0 0 0 4px rgba(31,191,143,.25)}
+/* full-width top bar */
+nav{top:0;left:0;right:0;transform:none;width:100%;max-width:none;border-radius:0;justify-content:space-between;padding:14px 32px;
+  background:linear-gradient(180deg,rgba(11,26,22,.55),rgba(11,26,22,0));border:0;border-bottom:1px solid transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+nav.solid{background:rgba(251,250,246,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.logo{font-family:var(--serif);font-style:italic;font-weight:600;font-size:1.35rem;letter-spacing:0}
+.logo b{color:var(--gold)}
+.links a.active::after{background:var(--gold);height:2px}
+.pill{font-family:var(--sans);font-weight:600;letter-spacing:.02em;font-size:.76rem;color:var(--ink);border-color:var(--line)}
+/* hero */
+#home{background:linear-gradient(100deg,rgba(11,26,22,.92) 0%,rgba(11,26,22,.7) 45%,rgba(11,26,22,.35) 100%),linear-gradient(0deg,rgba(11,26,22,.9),transparent 45%),url(hero.jpg) 30% 40%/cover no-repeat #0b1a16;align-items:center}
+#home::before{display:none}
+.glow{background:radial-gradient(circle,rgba(217,164,65,.22),transparent 65%)}
+.hero-grid{align-items:center;padding-top:110px}
+.hbtn{font-family:var(--sans);font-weight:600;border-radius:999px;padding:10px 18px}
+.hbtn.red{background:var(--gold);border-color:var(--gold);color:#0b1a16}
+.hbtn.red:hover{background:#e8b65a}
+.card-photo{width:280px;padding:0;background:none;border:0;backdrop-filter:none;transform:none;text-align:center}
+.card-photo:hover{transform:translateY(-4px)}
+.card-photo img:not(.seal){border-radius:50%;aspect-ratio:1/1;object-position:50% 20%;border:4px solid var(--gold);box-shadow:0 0 0 10px rgba(217,164,65,.15),0 24px 50px rgba(0,0,0,.45)}
+.card-photo .seal{right:14px!important;top:6px!important}
+.card-photo .cap span{color:var(--gold)}
+/* sections: number-style labels above headings */
+.split{display:block}
+.label{font-family:var(--sans);font-weight:700;color:var(--red);letter-spacing:.14em;margin-bottom:10px;padding:0;display:flex;align-items:center;gap:12px}
+.label::before{content:"";width:28px;height:2px;background:var(--gold)}
+.stats{border-top:0;gap:14px;grid-template-columns:repeat(4,1fr)}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin:0}
+.stat:last-child{border-right:1px solid var(--line)}
+.stat .v{font-family:var(--serif);color:var(--red)}
+.filters button.on{background:var(--red);border-color:var(--red)}
+.row .yr{font-family:var(--sans);font-weight:600;color:var(--muted)}
+.now{color:var(--red);font-size:.74rem;letter-spacing:.04em;background:var(--red-soft);padding:3px 9px;border-radius:999px}
+.row li::before{background:var(--gold)}
+.row.open .plus{color:var(--red)}
+.card{border-radius:6px 22px 6px 22px}
+.g1{background:linear-gradient(135deg,#0b4f6c,#1b8aa8)}
+.g2{background:linear-gradient(135deg,#1e2b4d,#3a4f8a)}
+.g3{background:linear-gradient(135deg,#0f7b5f,#1fbf8f)}
+.g4{background:linear-gradient(135deg,#8a5a12,#d9a441)}
+.card .top::after{background-image:radial-gradient(rgba(255,255,255,.18) 1px,transparent 1.5px);background-size:14px 14px}
+.feature{background:linear-gradient(135deg,#0b1a16,#123d33)}
+.feature .k{color:var(--gold)}
+.press{background:var(--gold);color:#0b1a16;font-family:var(--sans);font-weight:700;border-radius:999px}
+.ar .y{font-family:var(--sans);font-weight:700}
+.ar .i{color:var(--gold)}
+.sk{border-left:3px solid var(--gold)}
+.sk .n{color:var(--gold)}
+#contact{background:#0b1a16;background-image:radial-gradient(600px 300px at 85% 0%,rgba(217,164,65,.18),transparent 60%);color:#cfd6d2}
+#contact h2{color:#fff}
+#contact h2 em{color:var(--gold)}
+#contact .lead{color:#b9c3be}
+#contact .label{color:var(--gold)}
+#contact .strip{color:#7f8c86}
+.cc{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1);color:#e8ece9}
+.cc b{color:#fff}
+.cc .k{color:#8fa098}
+.cc .v{color:var(--gold)}
+.ic{background:rgba(217,164,65,.14);color:var(--gold)}
+footer{border-radius:0;background:#071210;border-top:1px solid rgba(255,255,255,.06)}
+.flogo b{color:var(--gold);font-style:italic}
+#progress{background:var(--gold)}
+@media (max-width:880px){
+  nav{padding:12px 16px;background:rgba(11,26,22,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .card-photo{width:190px;margin:0 auto 0 0}
+  .scroll-cue{display:none}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat{border-bottom:1px solid var(--line)}
+}
+.card .top .big{position:absolute;right:16px;top:6px;left:auto;font-family:var(--serif);font-style:italic;font-size:3.6rem;font-weight:600;letter-spacing:-.02em;opacity:.3;background:none;padding:0;border-radius:0}
 </style>
 </head>
 <body>
@@ -264,7 +345,7 @@ footer{background:var(--dark);border-radius:44px 44px 0 0;color:#a3a097;padding:
     <li><a href="#skills">Skills</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <span class="pill"><img src="cornell-seal.png" alt="">CORNELL</span>
+  <span class="pill"><img src="cornell-seal.png" alt="">Cornell '29</span>
   <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
 </nav>
 
@@ -272,9 +353,9 @@ footer{background:var(--dark);border-radius:44px 44px 0 0;color:#a3a097;padding:
   <div class="glow"></div>
   <div class="hero-grid">
     <div>
-      <p class="eyebrow">Cornell University &middot; Dyson School &middot; Class of 2029</p>
-      <h1>Guilherme<br>Rizzo</h1>
-      <p class="role">Applied Economics &amp; Management, focused on finance</p>
+      <p class="eyebrow"><span class="dot"></span>Cornell University &middot; Dyson School &middot; Class of 2029</p>
+      <h1>Guilherme<br><em>Rizzo</em></h1>
+      <p class="role">Applied Economics &amp; Management &middot; Minor in Artificial Intelligence</p>
       <p class="sub">São Paulo, Brazil &middot; Greenwich, CT &middot; Ithaca, NY</p>
       <div class="hero-actions">
         <button class="hbtn copy" data-copy="gpr38@cornell.edu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>gpr38@cornell.edu</button>
@@ -284,7 +365,7 @@ footer{background:var(--dark);border-radius:44px 44px 0 0;color:#a3a097;padding:
     </div>
     <div class="card-photo">
       <img src="profile.jpg" alt="Headshot of Guilherme Rizzo">
-      <img class="seal" src="cornell-seal.png" alt="Cornell University seal"><div class="cap"><b>Gui Rizzo</b><span>B.S. AEM &middot; Cornell '29</span></div>
+      <img class="seal" src="cornell-seal.png" alt="Cornell University seal"><div class="cap"><b>Gui Rizzo</b><span>B.S. AEM &middot; AI Minor &middot; '29</span></div>
     </div>
   </div>
   <div class="scroll-cue">SCROLL TO EXPLORE<i></i></div>
@@ -294,8 +375,8 @@ footer{background:var(--dark);border-radius:44px 44px 0 0;color:#a3a097;padding:
   <div class="wrap split">
     <p class="label">About</p>
     <div class="reveal">
-      <h2>Finance, startups, and<br><em>three languages.</em></h2>
-      <p class="lead">I'm a sophomore at Cornell's Dyson School studying Applied Economics &amp; Management. This past summer I covered tech and healthcare public equities as an investment analyst at Expanding Capital, and I'm on the growth team at Cova, a Y Combinator startup modernizing Medicaid home care.</p>
+      <h2>Finance, AI, and<br><em>three languages.</em></h2>
+      <p class="lead">I'm a sophomore at Cornell's Dyson School studying Applied Economics &amp; Management with a minor in Artificial Intelligence. Right now I'm a Course Assistant for Cornell's 500-student Microeconomics lecture and I run JustGrow Marketing, my web and digital agency. Before that, I covered tech and healthcare equities as an investment analyst at Expanding Capital and worked on growth at Cova, a Y Combinator startup.</p>
       <p class="lead">I grew up between São Paulo and Greenwich, CT. I work natively in Portuguese and English and fluently in Spanish, and I've founded a web agency and a clean-water initiative along the way.</p>
       <div class="stats">
         <div class="stat"><p class="k">GPA</p><p class="v" data-count="3.90" data-dec="2">0</p><p class="d">out of 4.00</p></div>
@@ -319,7 +400,31 @@ footer{background:var(--dark);border-radius:44px 44px 0 0;color:#a3a097;padding:
         <button data-f="teaching">Teaching</button>
       </div>
       <div class="tl">
-        <div class="row reveal open" data-cat="finance">
+        <div class="row reveal open" data-cat="teaching">
+          <p class="yr"><span class="now">&#9679; Current</span></p>
+          <div>
+            <h3><span class="lg cu"><img src="cornell-seal.png" alt="Cornell"></span><span class="t">Cornell Dept. of Economics &mdash; Microeconomics Course Assistant</span></h3>
+            <p class="meta">Aug 2026 &ndash; Present &middot; Ithaca, NY</p>
+            <div class="more"><ul>
+              <li>Selected from a competitive applicant pool to support a 500-student Microeconomics lecture.</li>
+              <li>Lead 5+ hours of weekly in-class activities, office hours and tutoring at the Economics Support Center.</li>
+            </ul><div class="tags"><span class="tag">Teaching</span><span class="tag">Economics</span></div></div>
+          </div>
+          <span class="plus">+</span>
+        </div>
+        <div class="row reveal" data-cat="startup">
+          <p class="yr"><span class="now">&#9679; Current</span></p>
+          <div>
+            <h3><span class="lg jg">JG</span><span class="t">JustGrow Marketing &mdash; Founder</span></h3>
+            <p class="meta">Jun 2025 &ndash; Present &middot; Old Greenwich, CT</p>
+            <div class="more"><ul>
+              <li>Founded a digital agency building websites and online strategies, scaling to 17+ clients and five figures in revenue.</li>
+              <li>Consulted with local owners in financial services, retail and hospitality, using AI tools to automate design and SEO.</li>
+            </ul><div class="tags"><span class="tag">Founder</span><span class="tag">Web</span><span class="tag">AI</span></div><a class="ext" href="https://justgrow-marketing.com" target="_blank" rel="noopener" onclick="event.stopPropagation()">Visit justgrow-marketing.com &#8599;</a></div>
+          </div>
+          <span class="plus">+</span>
+        </div>
+        <div class="row reveal" data-cat="finance">
           <p class="yr">2026</p>
           <div>
             <h3><span class="lg ec">EC</span><span class="t">Expanding Capital &mdash; Investment Summer Analyst</span></h3>
@@ -332,38 +437,14 @@ footer{background:var(--dark);border-radius:44px 44px 0 0;color:#a3a097;padding:
           <span class="plus">+</span>
         </div>
         <div class="row reveal" data-cat="startup">
-          <p class="yr">2026&ndash;now</p>
+          <p class="yr">2026</p>
           <div>
             <h3><span class="lg cova">C</span><span class="t">Cova (Y Combinator S26) &mdash; Growth &amp; Strategy Intern</span></h3>
-            <p class="meta">Jun 2026 &ndash; Present &middot; Detroit, MI</p>
+            <p class="meta">Jun 2026 &ndash; 2026 &middot; Detroit, MI</p>
             <div class="more"><ul>
               <li>Partnered directly with the founders as the sole intern at a startup modernizing Medicaid home care.</li>
               <li>Launched special education district outreach via Apollo.io, securing 20+ director meetings to scale program onboarding.</li>
             </ul><div class="tags"><span class="tag">Growth</span><span class="tag">Healthcare</span><span class="tag">YC</span></div></div>
-          </div>
-          <span class="plus">+</span>
-        </div>
-        <div class="row reveal" data-cat="teaching">
-          <p class="yr">2026&ndash;now</p>
-          <div>
-            <h3><span class="lg cu"><img src="cornell-seal.png" alt="Cornell"></span><span class="t">Cornell Dept. of Economics &mdash; Microeconomics Course Assistant</span></h3>
-            <p class="meta">Aug 2026 &ndash; Present &middot; Ithaca, NY</p>
-            <div class="more"><ul>
-              <li>Selected from a competitive applicant pool to support a 500-student Microeconomics lecture.</li>
-              <li>Lead 5+ hours of weekly in-class activities, office hours and tutoring at the Economics Support Center.</li>
-            </ul><div class="tags"><span class="tag">Teaching</span><span class="tag">Economics</span></div></div>
-          </div>
-          <span class="plus">+</span>
-        </div>
-        <div class="row reveal" data-cat="startup">
-          <p class="yr">2025&ndash;now</p>
-          <div>
-            <h3><span class="lg jg">JG</span><span class="t">JustGrow Marketing &mdash; Founder</span></h3>
-            <p class="meta">Jun 2025 &ndash; Present &middot; Old Greenwich, CT</p>
-            <div class="more"><ul>
-              <li>Founded a digital agency building websites and online strategies, scaling to 17+ clients and five figures in revenue.</li>
-              <li>Consulted with local owners in financial services, retail and hospitality, using AI tools to automate design and SEO.</li>
-            </ul><div class="tags"><span class="tag">Founder</span><span class="tag">Web</span><span class="tag">AI</span></div><a class="ext" href="https://justgrow-marketing.com" target="_blank" rel="noopener" onclick="event.stopPropagation()">Visit justgrow-marketing.com &#8599;</a></div>
           </div>
           <span class="plus">+</span>
         </div>
@@ -379,9 +460,9 @@ footer{background:var(--dark);border-radius:44px 44px 0 0;color:#a3a097;padding:
     <div>
       <h2 class="reveal">On campus &amp; <em>beyond.</em></h2>
       <div class="cards">
-        <div class="card reveal"><div class="top g2"><span class="big">PSE</span><span>BUSINESS FRATERNITY</span></div><div class="body"><h3>Pi Sigma Epsilon</h3><p class="r">Analyst &middot; Member Class VP of Philanthropy</p><p>Earned 1 of 13 spots among 160+ applicants and led a $1,200+ fundraiser for the Rach's Hope Foundation.</p></div></div>
-        <div class="card reveal"><div class="top g3"><span class="big">CLIB</span><span>TREASURER</span></div><div class="body"><h3>Cornell Latinos in Business</h3><p class="r">Analyst &middot; Treasurer</p><p>Direct the club's operating budget and present Latin American market analysis and valuation concepts in Portuguese and Spanish.</p></div></div>
-        <div class="card reveal"><div class="top g4"><span class="big">FC</span><span>CLUB SOCCER</span></div><div class="body"><h3>Cornell Men's Club Soccer</h3><p class="r">VP of Internal Relations &middot; Merchandise Chair</p><p>Compete in regional and national tournaments, and secured local sponsorships to fund 100+ team uniforms.</p></div></div>
+        <div class="card reveal"><div class="top g2"><span class="big">PSE</span><span>BUSINESS FRATERNITY</span></div><div class="body"><h3>Pi Sigma Epsilon</h3><p class="r">Analyst &middot; Member Class VP of Philanthropy</p><p>Earned 1 of 13 spots among 160+ applicants and led a $1,200+ fundraiser for the Rach's Hope Foundation.</p><a class="ext" href="https://cornellpse.com/" target="_blank" rel="noopener">cornellpse.com &#8599;</a></div></div>
+        <div class="card reveal"><div class="top g3"><span class="big">CLIB</span><span>TREASURER</span></div><div class="body"><h3>Cornell Latinos in Business</h3><p class="r">Analyst &middot; Treasurer</p><p>Direct the club's operating budget and present Latin American market analysis and valuation concepts in Portuguese and Spanish.</p><a class="ext" href="https://www.cornelllatinosinbusiness.org/" target="_blank" rel="noopener">cornelllatinosinbusiness.org &#8599;</a></div></div>
+        <div class="card reveal"><div class="top g4"><span class="big">FC</span><span>CLUB SOCCER</span></div><div class="body"><h3>Cornell Men's Club Soccer</h3><p class="r">VP of Internal Relations &middot; Merchandise Chair</p><p>Compete in regional and national tournaments, and secured local sponsorships to fund 100+ team uniforms.</p><a class="ext" href="https://cornellmundialfc.weebly.com/" target="_blank" rel="noopener">cornellmundialfc.weebly.com &#8599;</a></div></div>
         <div class="card reveal"><div class="top g1"><span class="big">H&#8322;O</span><span>SOCIAL INITIATIVE</span></div><div class="body"><h3>Water For All</h3><p class="r">Founder &middot; Lead Researcher</p><p>A clean-water initiative for favela São Miguel in São Paulo. Details below.</p></div></div>
       </div>
       <div class="feature reveal">
@@ -430,7 +511,7 @@ footer{background:var(--dark);border-radius:44px 44px 0 0;color:#a3a097;padding:
     <div>
       <h2 class="reveal">Education.</h2>
       <div class="edu">
-        <div class="ebox reveal"><img src="cornell-seal.png" alt="Cornell University seal" style="width:46px;height:46px;float:right"><p class="k">University</p><h3>Cornell University</h3><p class="d">B.S. Applied Economics &amp; Management &middot; Expected May 2029</p><p>Charles H. Dyson School of Applied Economics and Management. GPA 3.90/4.00. Coursework: Financial Accounting, Microeconomics, Macroeconomics, Calculus, Applied Statistics, Finance.</p></div>
+        <div class="ebox reveal"><img src="cornell-seal.png" alt="Cornell University seal" style="width:46px;height:46px;float:right"><p class="k">University</p><h3>Cornell University</h3><p class="d">B.S. Applied Economics &amp; Management &middot; Minor in Artificial Intelligence &middot; Expected May 2029</p><p>Charles H. Dyson School of Applied Economics and Management. GPA 3.90/4.00. Coursework: Financial Accounting, Microeconomics, Macroeconomics, Calculus, Applied Statistics, Finance.</p></div>
         <div class="ebox reveal"><p class="k">High school</p><h3>Greenwich High School</h3><p class="d">Sep 2021 &ndash; Jun 2025 &middot; Greenwich, CT</p><p>10 APs &middot; National Hispanic Scholar &middot; Varsity Soccer and Rugby.</p></div>
       </div>
     </div>
@@ -448,7 +529,7 @@ footer{background:var(--dark);border-radius:44px 44px 0 0;color:#a3a097;padding:
         <div class="sk"><span class="n">03</span><b>Excel</b></div>
         <div class="sk"><span class="n">04</span><b>PowerPoint</b></div>
         <div class="sk"><span class="n">05</span><b>Web Development</b></div>
-        <div class="sk"><span class="n">06</span><b>AI Automation</b></div>
+        <div class="sk"><span class="n">06</span><b>AI Tools &amp; Automation</b></div>
         <div class="sk"><span class="n">07</span><b>Portuguese (Native)</b></div>
         <div class="sk"><span class="n">08</span><b>Spanish (Fluent)</b></div>
       </div>
@@ -476,7 +557,7 @@ footer{background:var(--dark);border-radius:44px 44px 0 0;color:#a3a097;padding:
       <p class="flogo"><b>GR</b> Guilherme Rizzo</p>
       <div class="flinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#leadership">Leadership</a><a href="#awards">Awards</a><a href="https://justgrow-marketing.com" target="_blank" rel="noopener">JustGrow &#8599;</a><a href="#contact">Contact</a><a href="https://www.linkedin.com/in/gui-rizzo" target="_blank" rel="noopener">LinkedIn &#8599;</a></div>
     </div>
-    <p class="fine">&copy; 2026 Guilherme Rizzo &middot; Built for AEM Spreadsheet Modeling &middot; Hosted on GitHub Pages</p>
+    <p class="fine">&copy; 2026 Guilherme Rizzo &middot; São Paulo &rarr; Greenwich &rarr; Ithaca</p>
   </div>
 </footer>
 
